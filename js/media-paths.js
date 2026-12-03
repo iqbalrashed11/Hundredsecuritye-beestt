@@ -2,7 +2,7 @@
 const SITE_MEDIA = {
   logoSvg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#d4a72c" stroke-width="1.8" aria-hidden="true"><path d="M12 2 20 5v6c0 5.2-3.4 8.8-8 10.7C7.4 19.8 4 16.2 4 11V5l8-3Z"/><path d="M12 7v8M8 11h8"/></svg>',
   banners: [
-    { id: "b1", image: "assets/banners/bbbb1111.webp" }
+    { id: "b1", image: "./assets/banners/bbbb1111.webp" }
   ],
   categories: {
     all: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#d4a72c" stroke-width="1.8"><path d="M12 2 20 5v6c0 5.2-3.4 8.8-8 10.7C7.4 19.8 4 16.2 4 11V5l8-3Z"/><path d="M12 7v8M8 11h8"/></svg>',
