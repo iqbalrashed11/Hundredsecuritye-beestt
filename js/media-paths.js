@@ -14,28 +14,28 @@ const SITE_MEDIA = {
   },
   servicePhotos: {
     // 1. Security Guard (A) — সিকিউরিটি গার্ড (ক)
-    1: "",
+    1: "assets/photos/111111111.webp",
 
     // 2. Security Guard (B) — সিকিউরিটি গার্ড (খ)
-    2: "",
+    2: "assets/photos/2222.webp",
 
     // 3. Security Guard (C) — সিকিউরিটি গার্ড (গ)
-    3: "",
+    3: "assets/photos/3333333.webp",
 
     // 4. Security Supervisor — সিকিউরিটি সুপারভাইজার
-    4: "",
+    4: "assets/photos/44444.webp",
 
     // 5. Security In charge — সিকিউরিটি ইনচার্জ
-    5: "",
+    5: "assets/photos/5555555.webp",
 
     // 6. Lady Guard — লেডি গার্ড (মহিলা গার্ড)
-    6: "",
+    6: "assets/photos/9999999.webp",
 
     // 7. Office Peon — অফিস পিয়ন
-    7: "",
+    7: "assets/photos/777777.webp",
 
     // 8. Cleaner — ক্লিনার স্টাফ
-    8: "",
+    8: "assets/photos/8888888.webp",
 
     // 9. Armed Guard (with short gun) — শর্ট গানসহ আর্মড গার্ড
     9: "",
